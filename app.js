@@ -93,8 +93,11 @@
     const sp = document.getElementById("setpick");
     if (sp) sp.onchange = () => { S.set = sp.value; S.topic = "All"; save(); home(); };
     $app.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => { S.topic = b.dataset.topic; save(); home(); });
-    document.getElementById("reset").onclick = () => {
-      if (confirm("Reset your progress for " + set.title + "?")) { delete S.sets[S.set]; save(); home(); }
+    const rb = document.getElementById("reset");
+    rb.onclick = () => {
+      if (rb.dataset.armed) { delete S.sets[S.set]; save(); toast("Progress reset"); home(); return; }
+      rb.dataset.armed = "1"; rb.textContent = "Tap again to reset " + set.title;
+      setTimeout(() => { if (rb.isConnected) { delete rb.dataset.armed; rb.textContent = "Reset progress for this set"; } }, 4000);
     };
   }
 
