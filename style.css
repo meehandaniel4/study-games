@@ -95,3 +95,47 @@ select.setpick{width:100%;margin-top:14px;background:var(--card);color:var(--tex
 .seg{display:flex;background:var(--card);border-radius:14px;padding:4px;gap:4px;margin:10px 0}
 .seg button{flex:1;padding:10px;border-radius:10px;font-weight:600;font-size:14px}
 .seg button.on{background:var(--accent)}
+/* setup + customization */
+.setup{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:16px 0 14px}
+.setup .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags .muted{flex-basis:100%}
+.tagpill{background:var(--bg2);border-radius:999px;padding:5px 10px;font-size:12.5px;font-weight:600}
+.mini{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px;font-weight:600;min-height:36px}
+.mini.danger{color:var(--bad)}
+.chips.wrap{flex-wrap:wrap;overflow:visible}
+.chip .cnt{opacity:.65;font-size:12px;margin-left:2px}
+.btnrow2{display:flex;gap:8px;margin-top:8px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opts.three{flex-direction:row}
+.opts.three .opt{flex:1;justify-content:center}
+.opt{display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 14px;text-align:left;font-weight:600;font-size:15px}
+.opt small{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:2px}
+.opt .box{width:22px;height:22px;border-radius:7px;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;flex:none;font-size:14px}
+.opt.on{border-color:var(--accent);background:rgba(139,123,255,.16)}
+.opt.on .box{background:var(--accent);border-color:var(--accent)}
+.seg button:not(.on){color:var(--muted)}
+.btn:disabled{cursor:default}
+/* question formats */
+.tfans{background:var(--card2);border:2px dashed var(--accent);border-radius:16px;padding:16px;font-size:18px;font-weight:650;text-align:center;margin-bottom:12px}
+.answers.two{flex-direction:row}
+.answers.two .ans{flex:1;text-align:center;font-weight:700}
+.ans.sel{border-color:var(--accent);background:rgba(139,123,255,.22)}
+.fill{display:flex;flex-direction:column;gap:0;margin-bottom:8px}
+.fill input{background:var(--card2);border:2px solid var(--line);border-radius:16px;padding:15px 16px;font:inherit;font-size:17px;color:var(--text);outline:none}
+.fill input:focus{border-color:var(--accent)}
+.fill input.good{border-color:var(--good);background:rgba(61,220,151,.14)}
+.fill input.bad{border-color:var(--bad);background:rgba(255,92,122,.14)}
+.fill .btn{margin-top:10px}
+.li.badli{border-left:4px solid var(--bad)}
+.li.okli{border-left:4px solid var(--good)}
+.li .you{color:var(--bad);font-size:13.5px;margin-top:3px}
+.lirow{display:flex;gap:8px;margin-top:8px}
+/* my questions */
+.qform{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.qform label{display:flex;flex-direction:column;gap:6px;font-size:13.5px;font-weight:600;color:var(--muted)}
+.qform input,.qform textarea,.bulk textarea{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:16px;color:var(--text);resize:vertical;width:100%}
+.qform input:focus,.qform textarea:focus,.bulk textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+.bulk{background:var(--card);border-radius:14px;padding:12px 14px;margin-top:14px}
+.bulk summary{font-weight:700;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

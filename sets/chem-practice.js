@@ -5,6 +5,11 @@ window.STUDY_SETS.push({
   id: "chem-practice",
   title: "Chemistry Practice",
   emoji: "🧪",
+  // Difficulty: listed ids are easy or hard; everything else is medium.
+  diff: {
+    easy: "m1 m2 m3 m4 m5 m6 m15 m16 p1 p2 p4 p5 p6 a1 a4 a9 a10 a12 a16 a19 a24 n4 n5 n6 n7 t1 t2 t4 t5 t6 t7 t8 t9 t13 t15 r3 r4 b1 b2 b3 b4 b7 b10 b13 b14 c1 c4 c8 c9 c11 c13 c15 c18 c21 e1 e2 e11 e12 s1 s4 h1 h4 g1 g3 g4 g7 o1 o5 o6 k1 k2 k6 k9 k10 k12 q1 q4",
+    hard: "m13 m14 m19 m20 a13 a14 a22 a23 n1 n2 n3 n9 r6 b8 b15 c14 c16 c17 c20 c23 c25 e4 e5 e15 e16 s6 s7 s8 h2 h3 g11 o3 o4 k5 k11 q2 q5"
+  },
   items: [
   // ---------- Measurement ----------
   {id:"m1",t:"Measurement",q:"3.2 km = ? m",a:"3,200 m",w:["320 m","32,000 m","0.0032 m"],x:"1 km = 1,000 m."},

@@ -7,6 +7,11 @@ window.STUDY_SETS.push({
   id: "chem-review-sheet",
   title: "Review Sheet Drill",
   emoji: "📄",
+  // Difficulty: listed ids are easy or hard; everything else is medium.
+  diff: {
+    easy: "1a 1b 1c 1d 2a 2b 2c 2d 6 7 8 9a 11a 11b 16 23a 23b 24a 24b 24c 24d 24e 24f 24g 24h 24i 28 31 35a 35b 35c 35e 61b",
+    hard: "3c 3d 4c 4d 5 20 21 33 34 36a 36b 36c 36d 36e 37 38 39 40 41 42 43 44 48 49a 49b 50 51 54 56 59a 59c 62 63 64 65 66 67 68"
+  },
   items: [
   // ---------- Measurement & Matter ----------
   {id:"1a",s:"1a",t:"Measurement",q:"55 km = ? m",a:"55,000 m",w:["5,500 m","0.055 m","550,000 m"],x:"1 km = 1,000 m, so 55 × 1,000 = 55,000 m."},
