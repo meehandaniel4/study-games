@@ -1,4 +1,5 @@
-// Chemistry Practice — original questions covering the same topics as the Big Time Review.
+// Chemistry Practice — original questions, kept to only what the Big Time Review sheet covers.
+// Topics match the sheet's sections.
 // Fields: id, t = topic, q = question, a = correct answer, w = wrong choices, x = explanation (optional).
 window.STUDY_SETS = window.STUDY_SETS || [];
 window.STUDY_SETS.push({
@@ -7,8 +8,8 @@ window.STUDY_SETS.push({
   emoji: "🧪",
   // Difficulty: listed ids are easy or hard; everything else is medium.
   diff: {
-    easy: "m1 m2 m3 m4 m5 m6 m15 m16 p1 p2 p4 p5 p6 a1 a4 a9 a10 a12 a16 a19 a24 n4 n5 n6 n7 t1 t2 t4 t5 t6 t7 t8 t9 t13 t15 r3 r4 b1 b2 b3 b4 b7 b10 b13 b14 c1 c4 c8 c9 c11 c13 c15 c18 c21 e1 e2 e11 e12 s1 s4 h1 h4 g1 g3 g4 g7 o1 o5 o6 k1 k2 k6 k9 k10 k12 q1 q4",
-    hard: "m13 m14 m19 m20 a13 a14 a22 a23 n1 n2 n3 n9 r6 b8 b15 c14 c16 c17 c20 c23 c25 e4 e5 e15 e16 s6 s7 s8 h2 h3 g11 o3 o4 k5 k11 q2 q5"
+    easy: "m1 m2 m3 m4 m5 m6 m15 m16 p1 p2 p4 p5 p6 a4 a9 a10 a12 a16 a19 a24 n4 n5 n6 n7 t1 t2 t4 t5 t6 t7 t8 t9 t13 t15 r3 r4 b1 b2 b3 b4 b7 b10 b13 b14 c1 c4 c8 c9 c11 c13 c15 c18 c21 e1 e2 e11 e12 s1 s4 h1 h4 g1 g3 g4 g7 o1 o5 o6 k1 k2 k6 k9 k10 q4 x4",
+    hard: "m13 m14 m19 m20 a13 a14 a22 a23 n1 n2 n3 n9 r6 b8 b15 c14 c16 c17 c20 c23 c25 e4 e5 e15 e16 s6 s7 s8 h2 h3 g11 o3 o4 k5 k11 q5 q9 x1 x2 x3 x5 x6"
   },
   items: [
   // ---------- Measurement ----------
@@ -35,54 +36,50 @@ window.STUDY_SETS.push({
 
   // ---------- Matter ----------
   {id:"p1",t:"Matter",q:"Which is a physical property?",a:"Melting point",w:["Reacts with water","Flammability","Tarnishes in air"],x:"You can measure a physical property without turning the substance into something new."},
-  {id:"p2",t:"Matter",q:"Which is a physical change?",a:"Ice melting",w:["Wood burning","Iron rusting","Baking a cake"]},
+  {id:"p2",t:"Matter",q:"Which is a physical property of copper?",a:"It conducts electricity",w:["It turns green in moist air over time","It reacts with nitric acid","It forms copper oxide when heated in air"],x:"A physical property can be seen without changing what the substance is. The others all make new substances."},
   {id:"p3",t:"Matter",q:"Which is a chemical property of sodium?",a:"Reacts violently with water",w:["Silvery color","Soft enough to cut","Density of 0.97 g/cm³"]},
   {id:"p4",t:"Matter",q:"Which of these is a compound?",a:"H₂O",w:["O₂","Fe","He"],x:"A compound has two or more DIFFERENT elements bonded together. O₂ is an element (only oxygen)."},
   {id:"p5",t:"Matter",q:"Which of these is an element?",a:"Copper",w:["Salt water","Carbon dioxide","Sugar"]},
-  {id:"p6",t:"Matter",q:"Which is a sign of a chemical change?",a:"Bubbles of a new gas form when two liquids mix",w:["Water boils","Sugar dissolves in tea","A glass breaks"]},
+  {id:"p6",t:"Matter",q:"Which is a chemical property of iron?",a:"It rusts in moist air",w:["It is attracted to a magnet","It melts at 1,538 °C","It is shiny and gray"],x:"Rusting makes a new substance (iron oxide), so it is a chemical property."},
 
   // ---------- Atoms & Light ----------
-  {id:"a1",t:"Atoms",q:"Thomson's model of the atom is nicknamed the…",a:"Plum pudding model",w:["Nuclear model","Planetary model","Electron cloud model"]},
-  {id:"a2",t:"Atoms",q:"A cathode ray bends toward a positive plate. What does that tell you?",a:"The particles in the ray are negative",w:["The particles are positive","The particles have no charge","The ray is made of light"]},
-  {id:"a3",t:"Atoms",q:"Most alpha particles went straight through the gold foil. What did that show?",a:"An atom is mostly empty space",w:["An atom is solid all the way through","Electrons are in the nucleus","Gold atoms have no nucleus"]},
-  {id:"a4",t:"Atoms",q:"Which subatomic particle has no charge?",a:"Neutron",w:["Proton","Electron","Alpha particle"]},
-  {id:"a5",t:"Atoms",q:"Iron-56 has atomic number 26. How many neutrons?",a:"30",w:["26","56","82"],x:"Neutrons = mass number − atomic number = 56 − 26."},
-  {id:"a6",t:"Atoms",q:"How many electrons does Ca²⁺ have? (atomic # 20)",a:"18",w:["20","22","2"],x:"2+ means it lost 2 electrons: 20 − 2 = 18."},
-  {id:"a7",t:"Atoms",q:"How many electrons does S²⁻ have? (atomic # 16)",a:"18",w:["16","14","32"],x:"2− means it gained 2 electrons: 16 + 2 = 18."},
-  {id:"a8",t:"Atoms",q:"How many electrons does Al³⁺ have? (atomic # 13)",a:"10",w:["13","16","3"],x:"13 − 3 = 10."},
-  {id:"a9",t:"Atoms",q:"Isotopes of the same element have different numbers of…",a:"Neutrons",w:["Protons","Electrons in a neutral atom","Energy levels"]},
-  {id:"a10",t:"Atoms",q:"Carbon-14 (atomic # 6) has how many protons and neutrons?",a:"6 protons, 8 neutrons",w:["8 protons, 6 neutrons","6 protons, 14 neutrons","14 protons, 6 neutrons"]},
-  {id:"a11",t:"Atoms",q:"Uranium-235 has 92 protons. How many neutrons?",a:"143",w:["92","235","327"],x:"235 − 92 = 143."},
-  {id:"a12",t:"Atoms",q:"Which pair are isotopes?",a:"Carbon-12 and carbon-14",w:["Carbon-14 and nitrogen-14","O₂ and O₃","Na and Na⁺"],x:"Same element (same protons), different mass numbers."},
-  {id:"a13",t:"Atoms",q:"Chlorine is 75.8% Cl-35 and 24.2% Cl-37. Average atomic mass?",a:"35.48 amu",w:["36.00 amu","35.00 amu","36.52 amu"],x:"(35)(0.758) + (37)(0.242) = 26.53 + 8.95 = 35.48."},
-  {id:"a14",t:"Atoms",q:"Element X is 20% X-10 and 80% X-11. Average atomic mass?",a:"10.8 amu",w:["10.5 amu","10.2 amu","11.0 amu"],x:"(10)(0.20) + (11)(0.80) = 2 + 8.8 = 10.8. Closer to 11 because there's more of it."},
-  {id:"a15",t:"Atoms",q:"Which of Dalton's ideas is still accepted today?",a:"Atoms combine in whole-number ratios to form compounds",w:["Atoms can't be split","All atoms of an element are identical","Atoms have no internal parts"]},
-  {id:"a16",t:"Atoms",q:"In the Bohr model, when an electron absorbs energy it…",a:"Jumps to a higher energy level",w:["Falls into the nucleus","Gives off light","Turns into a proton"]},
-  {id:"a17",t:"Atoms",q:"Why does an element's emission spectrum show only certain colored lines?",a:"Electron energy levels are quantized, so only certain energy drops happen",w:["Electrons move in random paths","The nucleus gives off the light","Every element gives off all colors"]},
-  {id:"a18",t:"Atoms",q:"A larger energy drop for an electron gives off light with…",a:"Higher frequency and shorter wavelength",w:["Lower frequency and longer wavelength","No change in color","Higher frequency and longer wavelength"],x:"E = hν, and c = λν. More energy → higher frequency → shorter wavelength."},
-  {id:"a19",t:"Atoms",q:"An orbital is…",a:"A region where there's a high probability of finding an electron",w:["A fixed circular path an electron follows","The center of the atom","A group of protons"]},
-  {id:"a20",t:"Atoms",q:"Maximum electrons in a p sublevel?",a:"6",w:["2","8","10"],x:"s holds 2, p holds 6, d holds 10, f holds 14."},
-  {id:"a21",t:"Atoms",q:"Maximum electrons in a d sublevel?",a:"10",w:["6","8","14"]},
-  {id:"a22",t:"Atoms",q:"Frequency of light with wavelength 5.00 × 10⁻⁷ m?",a:"6.00 × 10¹⁴ s⁻¹",w:["1.50 × 10² s⁻¹","6.00 × 10⁻¹⁴ s⁻¹","1.67 × 10⁻¹⁵ s⁻¹"],x:"ν = c ÷ λ = (3.00 × 10⁸) ÷ (5.00 × 10⁻⁷) = 6.00 × 10¹⁴ s⁻¹."},
-  {id:"a23",t:"Atoms",q:"Energy of a photon with frequency 6.00 × 10¹⁴ s⁻¹?",a:"3.98 × 10⁻¹⁹ J",w:["3.98 × 10¹⁹ J","1.10 × 10⁻⁴⁸ J","9.06 × 10⁴⁷ J"],x:"E = hν = (6.626 × 10⁻³⁴)(6.00 × 10¹⁴) = 3.98 × 10⁻¹⁹ J."},
-  {id:"a24",t:"Atoms",q:"As the wavelength of light gets longer, its energy…",a:"Decreases",w:["Increases","Stays the same","Doubles"]},
+  {id:"a2",t:"Atoms & Nuclear",q:"A cathode ray bends toward a positive plate. What does that tell you?",a:"The particles in the ray are negative",w:["The particles are positive","The particles have no charge","The ray is made of light"]},
+  {id:"a3",t:"Atoms & Nuclear",q:"Most alpha particles went straight through the gold foil. What did that show?",a:"An atom is mostly empty space",w:["An atom is solid all the way through","Electrons are in the nucleus","Gold atoms have no nucleus"]},
+  {id:"a4",t:"Atoms & Nuclear",q:"Which subatomic particle has no charge?",a:"Neutron",w:["Proton","Electron","Alpha particle"]},
+  {id:"a5",t:"Atoms & Nuclear",q:"Iron-56 has atomic number 26. How many neutrons?",a:"30",w:["26","56","82"],x:"Neutrons = mass number − atomic number = 56 − 26."},
+  {id:"a6",t:"Atoms & Nuclear",q:"How many electrons does Ca²⁺ have? (atomic # 20)",a:"18",w:["20","22","2"],x:"2+ means it lost 2 electrons: 20 − 2 = 18."},
+  {id:"a7",t:"Atoms & Nuclear",q:"How many electrons does S²⁻ have? (atomic # 16)",a:"18",w:["16","14","32"],x:"2− means it gained 2 electrons: 16 + 2 = 18."},
+  {id:"a8",t:"Atoms & Nuclear",q:"How many electrons does Al³⁺ have? (atomic # 13)",a:"10",w:["13","16","3"],x:"13 − 3 = 10."},
+  {id:"a9",t:"Atoms & Nuclear",q:"Isotopes of the same element have different numbers of…",a:"Neutrons",w:["Protons","Electrons in a neutral atom","Energy levels"]},
+  {id:"a10",t:"Atoms & Nuclear",q:"Carbon-14 (atomic # 6) has how many protons and neutrons?",a:"6 protons, 8 neutrons",w:["8 protons, 6 neutrons","6 protons, 14 neutrons","14 protons, 6 neutrons"]},
+  {id:"a11",t:"Atoms & Nuclear",q:"Uranium-235 has 92 protons. How many neutrons?",a:"143",w:["92","235","327"],x:"235 − 92 = 143."},
+  {id:"a12",t:"Atoms & Nuclear",q:"Which pair are isotopes?",a:"Carbon-12 and carbon-14",w:["Carbon-14 and nitrogen-14","O₂ and O₃","Na and Na⁺"],x:"Same element (same protons), different mass numbers."},
+  {id:"a13",t:"Atoms & Nuclear",q:"Chlorine is 75.8% Cl-35 and 24.2% Cl-37. Average atomic mass?",a:"35.48 amu",w:["36.00 amu","35.00 amu","36.52 amu"],x:"(35)(0.758) + (37)(0.242) = 26.53 + 8.95 = 35.48."},
+  {id:"a14",t:"Atoms & Nuclear",q:"Element X is 20% X-10 and 80% X-11. Average atomic mass?",a:"10.8 amu",w:["10.5 amu","10.2 amu","11.0 amu"],x:"(10)(0.20) + (11)(0.80) = 2 + 8.8 = 10.8. Closer to 11 because there's more of it."},
+  {id:"a15",t:"Atoms & Nuclear",q:"Which of Dalton's ideas is still accepted today?",a:"Atoms combine in whole-number ratios to form compounds",w:["Atoms can't be split","All atoms of an element are identical","Atoms have no internal parts"]},
+  {id:"a16",t:"Atoms & Nuclear",q:"In the Bohr model, when an electron absorbs energy it…",a:"Jumps to a higher energy level",w:["Falls into the nucleus","Gives off light","Turns into a proton"]},
+  {id:"a17",t:"Atoms & Nuclear",q:"Why does an element's emission spectrum show only certain colored lines?",a:"Electron energy levels are quantized, so only certain energy drops happen",w:["Electrons move in random paths","The nucleus gives off the light","Every element gives off all colors"]},
+  {id:"a18",t:"Atoms & Nuclear",q:"A larger energy drop for an electron gives off light with…",a:"Higher frequency and shorter wavelength",w:["Lower frequency and longer wavelength","No change in color","Higher frequency and longer wavelength"],x:"E = hν, and c = λν. More energy → higher frequency → shorter wavelength."},
+  {id:"a19",t:"Atoms & Nuclear",q:"An orbital is…",a:"A region where there's a high probability of finding an electron",w:["A fixed circular path an electron follows","The center of the atom","A group of protons"]},
+  {id:"a22",t:"Atoms & Nuclear",q:"Frequency of light with wavelength 5.00 × 10⁻⁷ m?",a:"6.00 × 10¹⁴ s⁻¹",w:["1.50 × 10² s⁻¹","6.00 × 10⁻¹⁴ s⁻¹","1.67 × 10⁻¹⁵ s⁻¹"],x:"ν = c ÷ λ = (3.00 × 10⁸) ÷ (5.00 × 10⁻⁷) = 6.00 × 10¹⁴ s⁻¹."},
+  {id:"a23",t:"Atoms & Nuclear",q:"Energy of a photon with frequency 6.00 × 10¹⁴ s⁻¹?",a:"3.98 × 10⁻¹⁹ J",w:["3.98 × 10¹⁹ J","1.10 × 10⁻⁴⁸ J","9.06 × 10⁴⁷ J"],x:"E = hν = (6.626 × 10⁻³⁴)(6.00 × 10¹⁴) = 3.98 × 10⁻¹⁹ J."},
+  {id:"a24",t:"Atoms & Nuclear",q:"As the wavelength of light gets longer, its energy…",a:"Decreases",w:["Increases","Stays the same","Doubles"]},
 
   // ---------- Nuclear ----------
-  {id:"n1",t:"Nuclear",q:"Uranium-238 (₉₂U) gives off an alpha particle. What's left?",a:"²³⁴₉₀Th",w:["²³⁴₉₂U","²³⁸₉₀Th","²³⁴₉₁Pa"],x:"Alpha = ⁴₂He. Mass: 238 − 4 = 234. Atomic #: 92 − 2 = 90 (thorium)."},
-  {id:"n2",t:"Nuclear",q:"Carbon-14 (₆C) gives off a beta particle. What's left?",a:"¹⁴₇N",w:["¹⁴₅B","¹⁰₄Be","¹³₆C"],x:"Beta = ⁰₋₁e. Mass stays 14. Atomic #: 6 = 7 + (−1), so it becomes 7 (nitrogen)."},
-  {id:"n3",t:"Nuclear",q:"Balance: ²³⁹₉₄Pu → ⁴₂He + ?",a:"²³⁵₉₂U",w:["²³⁵₉₄Pu","²⁴³₉₆Cm","²³⁹₉₂U"],x:"239 − 4 = 235 and 94 − 2 = 92 (uranium)."},
-  {id:"n4",t:"Nuclear",q:"Which radiation can be stopped by a sheet of paper?",a:"Alpha",w:["Beta","Gamma","All of them"]},
-  {id:"n5",t:"Nuclear",q:"Which radiation needs thick lead or concrete to block it?",a:"Gamma",w:["Alpha","Beta","None; paper stops all"]},
-  {id:"n6",t:"Nuclear",q:"What powers the Sun?",a:"Fusion of hydrogen nuclei",w:["Fission of uranium","Burning hydrogen with oxygen","Beta decay of carbon"]},
-  {id:"n7",t:"Nuclear",q:"Nuclear power plants run on…",a:"Fission",w:["Fusion","Combustion","Alpha decay of helium"]},
-  {id:"n8",t:"Nuclear",q:"80 g of an isotope has a half-life of 3 days. How much is left after 12 days?",a:"5 g",w:["10 g","20 g","2.5 g"],x:"12 ÷ 3 = 4 half-lives. 80 → 40 → 20 → 10 → 5 g."},
-  {id:"n9",t:"Nuclear",q:"1/8 of a sample is left. The half-life is 10 years. How much time passed?",a:"30 years",w:["80 years","10 years","40 years"],x:"1 → ½ → ¼ → ⅛ is 3 half-lives × 10 years."},
-  {id:"n10",t:"Nuclear",q:"In both fission and fusion, the energy comes from…",a:"A small amount of mass turning into energy (E = mc²)",w:["Electrons changing energy levels","Breaking chemical bonds","Heat from friction"]},
+  {id:"n1",t:"Atoms & Nuclear",q:"Uranium-238 (₉₂U) gives off an alpha particle. What's left?",a:"²³⁴₉₀Th",w:["²³⁴₉₂U","²³⁸₉₀Th","²³⁴₉₁Pa"],x:"Alpha = ⁴₂He. Mass: 238 − 4 = 234. Atomic #: 92 − 2 = 90 (thorium)."},
+  {id:"n2",t:"Atoms & Nuclear",q:"Carbon-14 (₆C) gives off a beta particle. What's left?",a:"¹⁴₇N",w:["¹⁴₅B","¹⁰₄Be","¹³₆C"],x:"Beta = ⁰₋₁e. Mass stays 14. Atomic #: 6 = 7 + (−1), so it becomes 7 (nitrogen)."},
+  {id:"n3",t:"Atoms & Nuclear",q:"Balance: ²³⁹₉₄Pu → ⁴₂He + ?",a:"²³⁵₉₂U",w:["²³⁵₉₄Pu","²⁴³₉₆Cm","²³⁹₉₂U"],x:"239 − 4 = 235 and 94 − 2 = 92 (uranium)."},
+  {id:"n4",t:"Atoms & Nuclear",q:"Which radiation can be stopped by a sheet of paper?",a:"Alpha",w:["Beta","Gamma","All of them"]},
+  {id:"n5",t:"Atoms & Nuclear",q:"Which radiation needs thick lead or concrete to block it?",a:"Gamma",w:["Alpha","Beta","None; paper stops all"]},
+  {id:"n6",t:"Atoms & Nuclear",q:"What powers the Sun?",a:"Fusion of hydrogen nuclei",w:["Fission of uranium","Burning hydrogen with oxygen","Beta decay of carbon"]},
+  {id:"n7",t:"Atoms & Nuclear",q:"Nuclear power plants run on…",a:"Fission",w:["Fusion","Combustion","Alpha decay of helium"]},
+  {id:"n8",t:"Atoms & Nuclear",q:"80 g of an isotope has a half-life of 3 days. How much is left after 12 days?",a:"5 g",w:["10 g","20 g","2.5 g"],x:"12 ÷ 3 = 4 half-lives. 80 → 40 → 20 → 10 → 5 g."},
+  {id:"n9",t:"Atoms & Nuclear",q:"1/8 of a sample is left. The half-life is 10 years. How much time passed?",a:"30 years",w:["80 years","10 years","40 years"],x:"1 → ½ → ¼ → ⅛ is 3 half-lives × 10 years."},
+  {id:"n10",t:"Atoms & Nuclear",q:"In both fission and fusion, the energy comes from…",a:"A small amount of mass turning into energy (E = mc²)",w:["Electrons changing energy levels","Breaking chemical bonds","Heat from friction"]},
 
   // ---------- Periodic Table ----------
   {id:"t1",t:"Periodic Table",q:"The modern periodic table is arranged by increasing…",a:"Atomic number",w:["Atomic mass","Number of neutrons","Density"]},
   {id:"t2",t:"Periodic Table",q:"Elements in the same group have similar properties because they have the same number of…",a:"Valence electrons",w:["Neutrons","Energy levels","Protons"]},
-  {id:"t3",t:"Periodic Table",q:"The period number tells you…",a:"How many energy levels are occupied",w:["The number of valence electrons","The number of neutrons","The charge of the ion"]},
   {id:"t4",t:"Periodic Table",q:"Which is a halogen?",a:"Bromine",w:["Neon","Calcium","Iron"]},
   {id:"t5",t:"Periodic Table",q:"Which is a noble gas?",a:"Argon",w:["Chlorine","Hydrogen","Nitrogen"]},
   {id:"t6",t:"Periodic Table",q:"Which is an alkali metal?",a:"Potassium",w:["Magnesium","Aluminum","Silver"]},
@@ -115,7 +112,7 @@ window.STUDY_SETS.push({
   {id:"b6",t:"Bonding",q:"What charge does aluminum usually form?",a:"3+",w:["3−","5−","2+"]},
   {id:"b7",t:"Bonding",q:"What charge does chlorine usually form?",a:"1−",w:["7+","1+","7−"]},
   {id:"b8",t:"Bonding",q:"Why can iron form both Fe²⁺ and Fe³⁺?",a:"It's a d-block element, so its d electrons can also be lost",w:["It's a noble gas","It has no valence electrons","It always follows the octet rule"]},
-  {id:"b9",t:"Bonding",q:"How many dots go around chlorine in its Lewis dot structure?",a:"7",w:["17","8","1"],x:"Dots = valence electrons. Chlorine is in group 17, so 7."},
+  {id:"b9",t:"Bonding",q:"How many valence electrons does chlorine have?",a:"7",w:["17","1","8"],x:"Chlorine is in group 17, so it has 7 electrons in its outer energy level."},
   {id:"b10",t:"Bonding",q:"How many valence electrons does nitrogen have?",a:"5",w:["7","3","14"]},
   {id:"b11",t:"Bonding",q:"Is ammonia (NH₃) polar or nonpolar?",a:"Polar (asymmetric)",w:["Nonpolar (symmetric)"],x:"The lone pair on nitrogen makes it a lopsided pyramid."},
   {id:"b12",t:"Bonding",q:"Is carbon tetrachloride (CCl₄) polar or nonpolar?",a:"Nonpolar (symmetric)",w:["Polar (asymmetric)"],x:"The four C–Cl bonds pull equally in all directions and cancel."},
@@ -210,9 +207,7 @@ window.STUDY_SETS.push({
   {id:"o4",t:"Solutions",q:"50.0 mL of 6.0 M HCl is diluted to 0.50 M. What's the final volume?",a:"600 mL",w:["300 mL","60 mL","25 mL"],x:"M₁V₁ = M₂V₂ → (6.0)(50.0) = (0.50)(V) → V = 600 mL."},
   {id:"o5",t:"Solutions",q:"A saturated solution…",a:"Holds the most solute it can at that temperature",w:["Can still dissolve more solute","Holds more than it normally could","Has no solute in it"]},
   {id:"o6",t:"Solutions",q:"For most solids, raising the temperature makes solubility…",a:"Increase",w:["Decrease","Stay the same","Drop to zero"]},
-  {id:"o7",t:"Solutions",q:"For gases dissolved in water, raising the temperature makes solubility…",a:"Decrease",w:["Increase","Stay the same","Double"],x:"That's why warm soda goes flat faster."},
   {id:"o8",t:"Solutions",q:"Stirring or crushing a solid changes…",a:"How fast it dissolves, not how much can dissolve",w:["How much can dissolve","The boiling point","Nothing at all"]},
-  {id:"o9",t:"Solutions",q:"\"Like dissolves like\" means oil (nonpolar) dissolves best in…",a:"A nonpolar solvent",w:["Water","Any polar solvent","Salt water"]},
 
   // ---------- Acids & Bases ----------
   {id:"k1",t:"Acids & Bases",q:"A solution with pH 7 is…",a:"Neutral",w:["Acidic","Basic","Impossible"]},
@@ -226,15 +221,20 @@ window.STUDY_SETS.push({
   {id:"k9",t:"Acids & Bases",q:"An Arrhenius base is a substance that…",a:"Gives off OH⁻ in water",w:["Gives off H⁺ in water","Donates protons","Has a pH below 7"]},
   {id:"k10",t:"Acids & Bases",q:"Acid + base → ?",a:"Salt + water",w:["Hydrogen gas + oxygen","Only water","Carbon dioxide + water"]},
   {id:"k11",t:"Acids & Bases",q:"20.0 mL of 0.10 M NaOH neutralizes 10.0 mL of HCl. Concentration of the HCl?",a:"0.20 M",w:["0.050 M","0.10 M","2.0 M"],x:"0.0200 L × 0.10 = 0.0020 mol NaOH = 0.0020 mol HCl ÷ 0.0100 L = 0.20 M."},
-  {id:"k12",t:"Acids & Bases",q:"Phenolphthalein turns pink in…",a:"A base",w:["An acid","Pure water","Any salt"]},
 
   // ---------- Equilibrium ----------
-  {id:"q1",t:"Equilibrium",q:"At equilibrium…",a:"The forward and reverse reaction rates are equal",w:["The reaction has stopped","There are always equal amounts of reactants and products","Only products are left"]},
-  {id:"q2",t:"Equilibrium",q:"N₂ + 3H₂ ⇌ 2NH₃ + heat. Increasing the pressure shifts it…",a:"Right (toward fewer gas molecules)",w:["Left","Nowhere","Right (toward more gas molecules)"],x:"Left side has 4 gas molecules, right side has 2."},
   {id:"q3",t:"Equilibrium",q:"N₂ + 3H₂ ⇌ 2NH₃ + heat. Adding heat shifts it…",a:"Left",w:["Right","Nowhere","Right, then stops"],x:"Heat is a product here, so adding it pushes the reaction back."},
   {id:"q4",t:"Equilibrium",q:"N₂ + 3H₂ ⇌ 2NH₃ + heat. Removing NH₃ shifts it…",a:"Right",w:["Left","Nowhere","Both ways equally"]},
   {id:"q5",t:"Equilibrium",q:"Keq expression for H₂ + I₂ ⇌ 2HI?",a:"[HI]² ÷ [H₂][I₂]",w:["[H₂][I₂] ÷ [HI]²","2[HI] ÷ [H₂][I₂]","[HI] ÷ [H₂][I₂]"],x:"Products over reactants, each raised to its coefficient."},
   {id:"q6",t:"Equilibrium",q:"Keq = 1.6 × 10⁻⁵. At equilibrium you'll find mostly…",a:"Reactants",w:["Products","Equal amounts","Nothing"]},
-  {id:"q7",t:"Equilibrium",q:"Adding a catalyst to a reaction at equilibrium…",a:"Doesn't shift it; it only gets there faster",w:["Shifts it toward products","Shifts it toward reactants","Changes Keq"]}
+  {id:"q8",t:"Equilibrium",q:"2SO₂ + O₂ ⇌ 2SO₃ + heat. Which shifts it toward products?",a:"Add more O₂",w:["Add heat","Add more SO₃","Remove SO₂"],x:"Le Chatelier: adding a reactant pushes the reaction forward. Heat is a product here, so adding heat pushes it back."},
+  {id:"q9",t:"Equilibrium",q:"Keq expression for 2SO₂ + O₂ ⇌ 2SO₃?",a:"[SO₃]² ÷ [SO₂]²[O₂]",w:["[SO₂]²[O₂] ÷ [SO₃]²","[SO₃] ÷ [SO₂][O₂]","2[SO₃] ÷ 2[SO₂][O₂]"],x:"Products over reactants, with each coefficient as an exponent."},
+  // ---------- Misc. Calculations ----------
+  {id:"x1",t:"Misc. Calculations",q:"Zn + 2HCl → ZnCl₂ + H₂. 0.500 L of H₂ is collected at 1.00 atm and 27 °C. Grams of Zn reacted? (Zn = 65.38 g/mol)",a:"1.33 g",w:["0.0203 g","1.46 g","2.65 g"],x:"n = PV/RT = (1.00)(0.500) ÷ (0.0821)(300) = 0.0203 mol H₂ = 0.0203 mol Zn. × 65.38 = 1.33 g."},
+  {id:"x2",t:"Misc. Calculations",q:"Zn + 2HCl → ZnCl₂ + H₂. 40.0 mL of 0.25 M HCl reacts with extra Zn. Formula units of ZnCl₂ made?",a:"3.01 × 10²¹ FU",w:["6.02 × 10²¹ FU","1.51 × 10²¹ FU","3.01 × 10²² FU"],x:"0.0400 L × 0.25 M = 0.010 mol HCl → ÷ 2 = 0.0050 mol ZnCl₂ × 6.022 × 10²³ = 3.01 × 10²¹."},
+  {id:"x3",t:"Misc. Calculations",q:"30.0 mL of HCl is titrated with 0.10 M NaOH. The endpoint is at 15.0 mL. pH of the original HCl?",a:"1.30",w:["1.00","0.70","2.60"],x:"mol NaOH = 0.0150 × 0.10 = 0.0015 = mol HCl. 0.0015 ÷ 0.0300 L = 0.050 M. pH = −log(0.050) = 1.30."},
+  {id:"x4",t:"Misc. Calculations",q:"A half-life is 8.0 days. How much of a 120 g sample is left after 24.0 days?",a:"15 g",w:["40 g","30 g","7.5 g"],x:"24.0 ÷ 8.0 = 3 half-lives. 120 → 60 → 30 → 15 g."},
+  {id:"x5",t:"Misc. Calculations",q:"200. mL of gas at STP is heated to 50 °C and squeezed into 0.100 L. Final pressure in kPa?",a:"240 kPa",w:["203 kPa","37 kPa","2,400 kPa"],x:"P₂ = P₁V₁T₂ ÷ V₂T₁ = (101.3)(0.200)(323) ÷ (0.100)(273) = 240 kPa."},
+  {id:"x6",t:"Misc. Calculations",q:"1.30 g Zn reacts with extra HCl, but only 0.380 L of H₂ is collected at 1.00 atm and 300 K. Percent yield?",a:"77.6%",w:["129%","22.4%","1.54%"],x:"Expected: 1.30 ÷ 65.38 = 0.0199 mol H₂. Got: (1.00)(0.380) ÷ (0.0821)(300) = 0.0154 mol. 0.0154 ÷ 0.0199 = 77.6%."},
   ]
 });

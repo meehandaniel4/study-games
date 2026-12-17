@@ -32,6 +32,8 @@
     ["bestQuiz", "bestSpeed", "bestMatch", "played"].forEach(k => d[k] = d[k] || 0);
     if (!Array.isArray(d.topics)) d.topics = [];
     if (S.topic && S.topic !== "All" && !d.topics.length && S.set !== MINE.id) d.topics = [S.topic]; // old single-topic setting
+    const have = new Set(curSet().items.map(i => i.t || "General"));
+    d.topics = d.topics.filter(t => have.has(t)); // drop topics a set no longer has
     return d;
   };
 
