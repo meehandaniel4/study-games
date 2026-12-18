@@ -198,7 +198,7 @@
   }
   const dueCount = () => { const d = setData(), now = Date.now(); return curSet().items.filter(i => (d.box[i.id] || 0) > 0 && (d.due[i.id] || 0) <= now).length; };
   const topBar = (title, right, back) =>
-    `<div class="top"><button class="back" data-go="${back || "home"}" aria-label="Back">‹</button><div class="title">${esc(title)}</div>${right || ""}</div>`;
+    `<div class="top"><button class="back" data-go="${back || "home"}" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div class="title">${esc(title)}</div>${right || ""}</div>`;
 
   // ---------- question pool from the setup ----------
   const activeTypes = () => { const t = Object.keys(S.cfg.types).filter(k => S.cfg.types[k]); return t.length ? t : ["mc"]; };
@@ -213,11 +213,11 @@
   function distractors(item, n) {
     const out = (item.w || []).filter(w => w && w !== item.a).slice(0, n);
     if (out.length < n) {
-      const all = curSet().items, same = all.filter(i => i.t === item.t);
-      for (const src of [shuffle(same), shuffle(all)]) for (const i of src) {
-        if (out.length >= n) break;
-        if (i.a !== item.a && !out.includes(i.a)) out.push(i.a);
-      }
+      // borrow answers that look like this one: same topic, same kind (number or words), similar length
+      const isNum = s => /^[\s~≈+\-−]*[\d.]/.test(s), num = isNum(item.a), L = item.a.length;
+      const score = i => (i.t === item.t ? 4 : 0) + (isNum(i.a) === num ? 3 : 0) - Math.abs(Math.log((i.a.length + 2) / (L + 2))) * 2 + Math.random() * 1.5;
+      const cand = curSet().items.filter(i => i.a !== item.a).map(i => [score(i), i.a]).sort((a, b) => b[0] - a[0]);
+      for (const [, a] of cand) { if (out.length >= n) break; if (!out.includes(a)) out.push(a); }
     }
     return out;
   }
@@ -289,7 +289,7 @@
     const bossesWon = Object.keys(d.bosses).length, tps = topicStats();
     const mastered = masteredCount();
     const freshN = set.items.filter(i => !(d.box[i.id] > 0)).length;
-    const smartSub = due ? `${plural(due, "question")} ready to come back` : freshN ? `${freshN} you haven't tried yet` : "you've seen everything. keep it fresh";
+    const smartSub = due ? `${due} to review${freshN ? " · " + freshN + " new" : ""}` : freshN ? `${freshN} you haven't tried yet` : "you've seen everything. keep it fresh";
     $app.innerHTML = `
       <div class="head">
         ${tile(119, "Fi", "Finalium", "logo", `<span class="mass">100.0</span>`)}
@@ -593,7 +593,7 @@
   const BOSSES = {
     "Measurement": ["Sg", "Sig Fig Goblin", "counts your zeros. all of them."],
     "Matter": ["Ph", "Phase Shifter", "physical or chemical? it won't say."],
-    "Atoms & Nuclear": ["Hl", "Half-Life", "half as scary every 5.62 days."],
+    "Atoms & Nuclear": ["Hl", "Half-Life", "gets half as scary every half-life."],
     "Periodic Table": ["Tb", "The Table", "118 boxes and it knows all of them."],
     "Periodic Trends": ["En", "Electronegativity", "steals electrons. and your confidence."],
     "Bonding": ["Bd", "Bond. Ionic Bond.", "shaken, not stirred."],
