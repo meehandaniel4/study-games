@@ -3,19 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#12101f">
+<meta name="theme-color" content="#f2ecdf" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b2420" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Study Games">
-<title>Study Games</title>
-<meta name="claude:search" content="A chemistry study game for phones with a setup screen to pick topics, difficulty, question count, timer and question types (multiple choice, true or false, type the answer), a test mode, your own custom questions, quizzes, a 60-second speed round, flip flashcards, a matching game, and a review mode for missed questions. Dark purple arcade look with XP, levels and streaks. Covers measurement, atoms, nuclear chemistry, the periodic table, bonding, naming, reactions, stoichiometry, gases, solutions, acids and bases, and equilibrium.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Finalium">
+<title>Finalium · chem final study game</title>
+<meta name="claude:search" content="Finalium, a chemistry final study game for phones built from a class review sheet. Notebook-paper look with periodic-table tiles. Modes: smart study that brings missed questions back, quiz with a custom setup (topics, difficulty, count, timer, multiple choice, true or false, type the answer, test mode), boss fights for each topic plus a final boss, a 60-second speed run, flashcards, and a matching game. XP levels named after elements, combos, sound effects, daily goal and streak, a countdown to the final, topic mastery bars, stamps to collect, and your own custom questions. Covers measurement, matter, atoms and nuclear, the periodic table and trends, bonding, naming, reactions, stoichiometry, energy, gases, solutions, acids and bases, equilibrium and multi-step calculations.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect x='3' y='3' width='58' height='58' rx='6' fill='%23ffd43b' stroke='%231c1a17' stroke-width='4'/><text x='32' y='45' font-family='Arial' font-weight='900' font-size='30' text-anchor='middle' fill='%231c1a17'>Fi</text></svg>">
+<link rel="preload" href="fonts/bricolage-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div id="app"></div>
-<div id="toast" class="toast"></div>
-<!-- Study sets: add a new file in sets/ and a script tag here -->
+<div id="toast" class="toast" role="status"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<!-- Question sets: add a file in sets/ and a script tag here -->
 <script src="sets/chem-practice.js"></script>
 <script src="sets/chem-review-sheet.js"></script>
 <script src="app.js"></script>
